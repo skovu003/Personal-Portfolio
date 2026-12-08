@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Portfolio</title>
+<style>
+  :root {
+    --paper: #f3f6f4;
+    --ink: #1c2b2a;
+    --muted: #55696a;
+    --teal: #0f6b6b;
+    --teal-dark: #0a4d4d;
+    --sand: #e3ebe7;
+    --line: #c5d3ce;
+    --focus: #b4530a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #101a1a;
+      --ink: #e6efec;
+      --muted: #9bb2af;
+      --teal: #6fcfc8;
+      --teal-dark: #9be3dd;
+      --sand: #182626;
+      --line: #2c4141;
+      --focus: #f0a35c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+  a { color: var(--teal); text-underline-offset: 3px; }
+  a:hover { color: var(--teal-dark); }
+  a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+
+  header {
+    background: var(--teal);
+    color: #fff;
+    padding: 4.5rem 1.5rem 3.5rem;
+  }
+  header .inner, main, footer { max-width: 44rem; margin: 0 auto; }
+  header h1 {
+    font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: clamp(2.4rem, 7vw, 3.8rem);
+    line-height: 1.1;
+    margin: 0 0 1rem;
+    letter-spacing: -0.02em;
+  }
+  header p { margin: 0; max-width: 38rem; font-size: 1.2rem; }
+
+  nav {
+    background: var(--sand);
+    border-bottom: 1px solid var(--line);
+    padding: 0.75rem 1.5rem;
+    font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+  }
+  nav .inner { max-width: 44rem; margin: 0 auto; display: flex; gap: 1.5rem; }
+
+  main { padding: 3rem 1.5rem 2rem; }
+  section { margin-bottom: 3.5rem; }
+  h2 {
+    font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1.7rem;
+    margin: 0 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 3px solid var(--teal);
+    display: inline-block;
+  }
+  h3 {
+    font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1.25rem;
+    margin: 0 0 0.5rem;
+  }
+
+  .project {
+    background: var(--sand);
+    border-left: 5px solid var(--teal);
+    padding: 1.5rem 1.5rem 1.25rem;
+    border-radius: 0 6px 6px 0;
+  }
+  .project p { margin: 0 0 0.75rem; }
+  .project ul { margin: 0; padding-left: 1.25rem; color: var(--muted); }
+
+  .weekly { list-style: none; margin: 0; padding: 0; }
+  .weekly li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .weekly li:first-child { padding-top: 0; }
+  .weekly a { font-weight: bold; font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif; }
+  .weekly span { display: block; color: var(--muted); }
+
+  footer {
+    padding: 1.5rem 1.5rem 3rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    border-top: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Your Name</h1>
+    <!-- Replace this bio with 2-3 sentences about you and this page -->
+    <p>I'm a student who enjoys building things for the web and learning how they work. This page collects my final project and the weekly work I completed along the way. Take a look around and see how my skills grew over the term.</p>
+  </div>
+</header>
+
+<nav aria-label="Page sections">
+  <div class="inner">
+    <a href="#final-project">Final Project</a>
+    <a href="#weekly-work">Weekly Work</a>
+  </div>
+</nav>
+
+<main>
+  <section id="final-project">
+    <h2>Final Project</h2>
+    <div class="project">
+      <!-- Replace with your project's real name and description -->
+      <h3>Project Title Goes Here</h3>
+      <p>Describe your final project in a few sentences: what it is, who it is for, and what problem it solves or what you wanted to explore.</p>
+      <ul>
+        <li>What I built: a short note on the main features or deliverables</li>
+        <li>Tools and skills used: for example HTML, CSS, design, research</li>
+        <li>What I learned: one takeaway from the process</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="weekly-work">
+    <h2>Weekly Work</h2>
+    <ul class="weekly">
+      <li>
+        <a href="https://example.com/project-1">Project 1 Name</a>
+        <span>One sentence describing what this project is and what you practiced.</span>
+      </li>
+      <li>
+        <a href="https://example.com/project-2">Project 2 Name</a>
+        <span>One sentence describing what this project is and what you practiced.</span>
+      </li>
+      <li>
+        <a href="https://example.com/project-3">Project 3 Name</a>
+        <span>Optional: delete this entry, or add more in the same format.</span>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Your Name
+</footer>
+
+</body>
+</html>
